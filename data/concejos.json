@@ -1,314 +1,470 @@
 [
  {
   "codigo": "33001",
-  "nombre": "Allande"
+  "nombre": "Allande",
+  "lat": 43.2723,
+  "lon": -6.6084
  },
  {
   "codigo": "33002",
-  "nombre": "Aller"
+  "nombre": "Aller",
+  "lat": 43.161,
+  "lon": -5.6348
  },
  {
   "codigo": "33003",
-  "nombre": "Amieva"
+  "nombre": "Amieva",
+  "lat": 43.2692,
+  "lon": -5.1283
  },
  {
   "codigo": "33004",
-  "nombre": "Avilés"
+  "nombre": "Avilés",
+  "lat": 43.5586,
+  "lon": -5.9248
  },
  {
   "codigo": "33005",
-  "nombre": "Belmonte de Miranda"
+  "nombre": "Belmonte de Miranda",
+  "lat": 43.2819,
+  "lon": -6.2178
  },
  {
   "codigo": "33006",
-  "nombre": "Bimenes"
+  "nombre": "Bimenes",
+  "lat": 43.3302,
+  "lon": -5.5658
  },
  {
   "codigo": "33007",
-  "nombre": "Boal"
+  "nombre": "Boal",
+  "lat": 43.429,
+  "lon": -6.8176
  },
  {
   "codigo": "33008",
-  "nombre": "Cabrales"
+  "nombre": "Cabrales",
+  "lat": 43.3168,
+  "lon": -4.8463
  },
  {
   "codigo": "33009",
-  "nombre": "Cabranes"
+  "nombre": "Cabranes",
+  "lat": 43.4196,
+  "lon": -5.4055
  },
  {
   "codigo": "33010",
-  "nombre": "Candamo"
- },
- {
-  "codigo": "33011",
-  "nombre": "Cangas de Onís"
+  "nombre": "Candamo",
+  "lat": 43.4366,
+  "lon": -6.0592
  },
  {
   "codigo": "33012",
-  "nombre": "Cangas del Narcea"
+  "nombre": "Cangas de Onís",
+  "lat": 43.3484,
+  "lon": -5.1275
+ },
+ {
+  "codigo": "33011",
+  "nombre": "Cangas del Narcea",
+  "lat": 43.1772,
+  "lon": -6.5521
  },
  {
   "codigo": "33013",
-  "nombre": "Caravia"
+  "nombre": "Caravia",
+  "lat": 43.4637,
+  "lon": -5.187
  },
  {
   "codigo": "33014",
-  "nombre": "Carreño"
+  "nombre": "Carreño",
+  "lat": 43.5902,
+  "lon": -5.7672
  },
  {
   "codigo": "33015",
-  "nombre": "Caso"
+  "nombre": "Caso",
+  "lat": 43.1824,
+  "lon": -5.344
  },
  {
   "codigo": "33016",
-  "nombre": "Castrillón"
+  "nombre": "Castrillón",
+  "lat": 43.56,
+  "lon": -5.9739
  },
  {
   "codigo": "33017",
-  "nombre": "Castropol"
+  "nombre": "Castropol",
+  "lat": 43.5276,
+  "lon": -7.0301
  },
  {
   "codigo": "33018",
-  "nombre": "Coaña"
+  "nombre": "Coaña",
+  "lat": 43.5147,
+  "lon": -6.7517
  },
  {
   "codigo": "33019",
-  "nombre": "Colunga"
+  "nombre": "Colunga",
+  "lat": 43.4855,
+  "lon": -5.2704
  },
  {
   "codigo": "33020",
-  "nombre": "Corvera de Asturias"
+  "nombre": "Corvera de Asturias",
+  "lat": 43.522,
+  "lon": -5.8701
  },
  {
   "codigo": "33021",
-  "nombre": "Cudillero"
+  "nombre": "Cudillero",
+  "lat": 43.5629,
+  "lon": -6.1454
  },
  {
   "codigo": "33022",
-  "nombre": "Degaña"
+  "nombre": "Degaña",
+  "lat": 42.9407,
+  "lon": -6.5711
  },
  {
   "codigo": "33023",
-  "nombre": "El Franco"
+  "nombre": "El Franco",
+  "lat": 43.5517,
+  "lon": -6.8292
  },
  {
   "codigo": "33024",
-  "nombre": "Gijón"
+  "nombre": "Gijón",
+  "lat": 43.5392,
+  "lon": -5.6595
  },
  {
   "codigo": "33025",
-  "nombre": "Gozón"
+  "nombre": "Gozón",
+  "lat": 43.6165,
+  "lon": -5.7881
  },
  {
   "codigo": "33026",
-  "nombre": "Grado"
+  "nombre": "Grado",
+  "lat": 43.3893,
+  "lon": -6.0699
  },
  {
   "codigo": "33027",
-  "nombre": "Grandas de Salime"
+  "nombre": "Grandas de Salime",
+  "lat": 43.2177,
+  "lon": -6.8764
  },
  {
   "codigo": "33028",
-  "nombre": "Ibias"
+  "nombre": "Ibias",
+  "lat": 43.0376,
+  "lon": -6.8729
  },
  {
   "codigo": "33029",
-  "nombre": "Illano"
+  "nombre": "Illano",
+  "lat": 43.3318,
+  "lon": -6.8649
  },
  {
   "codigo": "33030",
-  "nombre": "Illas"
+  "nombre": "Illas",
+  "lat": 43.4965,
+  "lon": -5.968
  },
  {
   "codigo": "33031",
-  "nombre": "Langreo"
- },
- {
-  "codigo": "33032",
-  "nombre": "Las Regueras"
- },
- {
-  "codigo": "33033",
-  "nombre": "Laviana"
- },
- {
-  "codigo": "33034",
-  "nombre": "Lena"
- },
- {
-  "codigo": "33035",
-  "nombre": "Llanera"
- },
- {
-  "codigo": "33036",
-  "nombre": "Llanes"
- },
- {
-  "codigo": "33037",
-  "nombre": "Mieres"
- },
- {
-  "codigo": "33038",
-  "nombre": "Morcín"
- },
- {
-  "codigo": "33039",
-  "nombre": "Muros de Nalón"
- },
- {
-  "codigo": "33040",
-  "nombre": "Nava"
- },
- {
-  "codigo": "33041",
-  "nombre": "Navia"
- },
- {
-  "codigo": "33042",
-  "nombre": "Noreña"
- },
- {
-  "codigo": "33043",
-  "nombre": "Onís"
- },
- {
-  "codigo": "33044",
-  "nombre": "Oviedo"
- },
- {
-  "codigo": "33045",
-  "nombre": "Parres"
- },
- {
-  "codigo": "33046",
-  "nombre": "Peñamellera Alta"
- },
- {
-  "codigo": "33047",
-  "nombre": "Peñamellera Baja"
- },
- {
-  "codigo": "33048",
-  "nombre": "Pesoz"
- },
- {
-  "codigo": "33049",
-  "nombre": "Piloña"
- },
- {
-  "codigo": "33050",
-  "nombre": "Ponga"
- },
- {
-  "codigo": "33051",
-  "nombre": "Pravia"
- },
- {
-  "codigo": "33052",
-  "nombre": "Proaza"
- },
- {
-  "codigo": "33053",
-  "nombre": "Quirós"
+  "nombre": "Langreo",
+  "lat": 43.2947,
+  "lon": -5.6834
  },
  {
   "codigo": "33054",
-  "nombre": "Ribadedeva"
+  "nombre": "Las Regueras",
+  "lat": 43.4144,
+  "lon": -5.9679
+ },
+ {
+  "codigo": "33032",
+  "nombre": "Laviana",
+  "lat": 43.2455,
+  "lon": -5.5629
+ },
+ {
+  "codigo": "33033",
+  "nombre": "Lena",
+  "lat": 43.1593,
+  "lon": -5.8296
+ },
+ {
+  "codigo": "33035",
+  "nombre": "Llanera",
+  "lat": 43.4413,
+  "lon": -5.8517
+ },
+ {
+  "codigo": "33036",
+  "nombre": "Llanes",
+  "lat": 43.4224,
+  "lon": -4.7545
+ },
+ {
+  "codigo": "33037",
+  "nombre": "Mieres",
+  "lat": 43.2536,
+  "lon": -5.778
+ },
+ {
+  "codigo": "33038",
+  "nombre": "Morcín",
+  "lat": 43.2824,
+  "lon": -5.8929
+ },
+ {
+  "codigo": "33039",
+  "nombre": "Muros de Nalón",
+  "lat": 43.5422,
+  "lon": -6.1047
+ },
+ {
+  "codigo": "33040",
+  "nombre": "Nava",
+  "lat": 43.3583,
+  "lon": -5.5056
+ },
+ {
+  "codigo": "33041",
+  "nombre": "Navia",
+  "lat": 43.5391,
+  "lon": -6.7226
+ },
+ {
+  "codigo": "33042",
+  "nombre": "Noreña",
+  "lat": 43.3942,
+  "lon": -5.7076
+ },
+ {
+  "codigo": "33043",
+  "nombre": "Onís",
+  "lat": 43.3368,
+  "lon": -4.9676
+ },
+ {
+  "codigo": "33044",
+  "nombre": "Oviedo",
+  "lat": 43.3623,
+  "lon": -5.8437
+ },
+ {
+  "codigo": "33045",
+  "nombre": "Parres",
+  "lat": 43.386,
+  "lon": -5.1909
+ },
+ {
+  "codigo": "33046",
+  "nombre": "Peñamellera Alta",
+  "lat": 43.3326,
+  "lon": -4.7035
+ },
+ {
+  "codigo": "33047",
+  "nombre": "Peñamellera Baja",
+  "lat": 43.3234,
+  "lon": -4.584
+ },
+ {
+  "codigo": "33048",
+  "nombre": "Pesoz",
+  "lat": 43.2569,
+  "lon": -6.8754
+ },
+ {
+  "codigo": "33049",
+  "nombre": "Piloña",
+  "lat": 43.3479,
+  "lon": -5.3647
+ },
+ {
+  "codigo": "33050",
+  "nombre": "Ponga",
+  "lat": 43.1914,
+  "lon": -5.1648
+ },
+ {
+  "codigo": "33051",
+  "nombre": "Pravia",
+  "lat": 43.4891,
+  "lon": -6.1118
+ },
+ {
+  "codigo": "33052",
+  "nombre": "Proaza",
+  "lat": 43.2531,
+  "lon": -6.0149
+ },
+ {
+  "codigo": "33053",
+  "nombre": "Quirós",
+  "lat": 43.1579,
+  "lon": -5.9728
  },
  {
   "codigo": "33055",
-  "nombre": "Ribadesella"
+  "nombre": "Ribadedeva",
+  "lat": 43.3747,
+  "lon": -4.5397
  },
  {
   "codigo": "33056",
-  "nombre": "Ribera de Arriba"
+  "nombre": "Ribadesella",
+  "lat": 43.462,
+  "lon": -5.0575
  },
  {
   "codigo": "33057",
-  "nombre": "Riosa"
+  "nombre": "Ribera de Arriba",
+  "lat": 43.3096,
+  "lon": -5.8758
  },
  {
   "codigo": "33058",
-  "nombre": "Salas"
+  "nombre": "Riosa",
+  "lat": 43.2303,
+  "lon": -5.8817
  },
  {
   "codigo": "33059",
-  "nombre": "San Martín de Oscos"
- },
- {
-  "codigo": "33060",
-  "nombre": "San Martín del Rey Aurelio"
+  "nombre": "Salas",
+  "lat": 43.4088,
+  "lon": -6.2609
  },
  {
   "codigo": "33061",
-  "nombre": "San Tirso de Abres"
+  "nombre": "San Martín de Oscos",
+  "lat": 43.2646,
+  "lon": -6.9618
  },
  {
-  "codigo": "33062",
-  "nombre": "Santa Eulalia de Oscos"
+  "codigo": "33060",
+  "nombre": "San Martín del Rey Aurelio",
+  "lat": 43.275,
+  "lon": -5.6031
  },
  {
   "codigo": "33063",
-  "nombre": "Santo Adriano"
+  "nombre": "San Tirso de Abres",
+  "lat": 43.4089,
+  "lon": -7.1429
+ },
+ {
+  "codigo": "33062",
+  "nombre": "Santa Eulalia de Oscos",
+  "lat": 43.2589,
+  "lon": -7.0204
  },
  {
   "codigo": "33064",
-  "nombre": "Sariego"
+  "nombre": "Santo Adriano",
+  "lat": 43.2708,
+  "lon": -6.0013
  },
  {
   "codigo": "33065",
-  "nombre": "Siero"
+  "nombre": "Sariego",
+  "lat": 43.4098,
+  "lon": -5.5583
  },
  {
   "codigo": "33066",
-  "nombre": "Sobrescobio"
+  "nombre": "Siero",
+  "lat": 43.3947,
+  "lon": -5.6632
  },
  {
   "codigo": "33067",
-  "nombre": "Somiedo"
+  "nombre": "Sobrescobio",
+  "lat": 43.2214,
+  "lon": -5.4541
  },
  {
   "codigo": "33068",
-  "nombre": "Soto del Barco"
+  "nombre": "Somiedo",
+  "lat": 43.093,
+  "lon": -6.2546
  },
  {
   "codigo": "33069",
-  "nombre": "Tapia de Casariego"
+  "nombre": "Soto del Barco",
+  "lat": 43.5328,
+  "lon": -6.0716
  },
  {
   "codigo": "33070",
-  "nombre": "Taramundi"
+  "nombre": "Tapia de Casariego",
+  "lat": 43.5705,
+  "lon": -6.9439
  },
  {
   "codigo": "33071",
-  "nombre": "Teverga"
+  "nombre": "Taramundi",
+  "lat": 43.3613,
+  "lon": -7.1093
  },
  {
   "codigo": "33072",
-  "nombre": "Tineo"
+  "nombre": "Teverga",
+  "lat": 43.1589,
+  "lon": -6.1029
  },
  {
   "codigo": "33073",
-  "nombre": "Valdés"
+  "nombre": "Tineo",
+  "lat": 43.3353,
+  "lon": -6.415
+ },
+ {
+  "codigo": "33034",
+  "nombre": "Valdés",
+  "lat": 43.5445,
+  "lon": -6.5351
  },
  {
   "codigo": "33074",
-  "nombre": "Vegadeo"
+  "nombre": "Vegadeo",
+  "lat": 43.4646,
+  "lon": -7.0507
  },
  {
   "codigo": "33075",
-  "nombre": "Villanueva de Oscos"
+  "nombre": "Villanueva de Oscos",
+  "lat": 43.3118,
+  "lon": -6.9856
  },
  {
   "codigo": "33076",
-  "nombre": "Villaviciosa"
+  "nombre": "Villaviciosa",
+  "lat": 43.4814,
+  "lon": -5.4348
  },
  {
   "codigo": "33077",
-  "nombre": "Villayón"
+  "nombre": "Villayón",
+  "lat": 43.4463,
+  "lon": -6.7068
  },
  {
   "codigo": "33078",
-  "nombre": "Yernes y Tameza"
+  "nombre": "Yernes y Tameza",
+  "lat": 43.2512,
+  "lon": -6.1285
  }
 ]

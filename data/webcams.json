@@ -38,7 +38,11 @@
   {
    "nombre": "Ría de Avilés",
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-de-aviles/aviles/aviles/ria-de-aviles-hd/6/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "puerto",
+    "rio"
+   ]
   },
   {
    "nombre": "Parque del muelle · Ría de Avilés",
@@ -171,6 +175,35 @@
    ]
   }
  ],
+ "Cangas del Narcea": [
+  {
+   "nombre": "Cangas del Narcea",
+   "url": "https://www.webcamsdeasturias.com/webcam.php?id=46",
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "montana",
+    "poblacion"
+   ]
+  }
+ ],
+ "Caravia": [
+  {
+   "nombre": "Playa de La Espasa",
+   "url": "https://www.webcamsdeasturias.com/asturias/comarca-del-sueve/caravia/caravia/playa-de-la-espasa-hd/71/",
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
+  },
+  {
+   "nombre": "Playas de La Espasa y La Isla",
+   "url": "https://www.webcamsdeasturias.com/asturias/comarca-del-sueve/caravia/caravia/playas-de-la-espasa-y-la-isla/169/",
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
+  }
+ ],
  "Carreño": [
   {
    "nombre": "Paseo Marítimo de Candás y Perlora",
@@ -220,14 +253,20 @@
   {
    "nombre": "Playa de Salinas",
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-de-aviles/castrillon/salinas/playa-de-salinas-hd/26/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   }
  ],
  "Castropol": [
   {
    "nombre": "Playa de Penarronda",
    "url": "https://www.webcamsdeasturias.com/asturias/oscos-eo/castropol/penarronda/playa-de-penarronda-hd/27/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Castropol desde Ribadeo",
@@ -294,7 +333,10 @@
   {
    "nombre": "Playa de la Concha de Artedo",
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-vaqueira/cudillero/lamuno/playa-de-la-concha-de-artedo/151/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   }
  ],
  "Degaña": [
@@ -323,7 +365,7 @@
    "url": "https://www.webcamsdeasturias.com/asturias/parque-historico-del-navia/el-franco/porcia/playa-de-porcia-tapia-hd/171/",
    "fuente": "Webcams de Asturias",
    "categorias": [
-    "montana"
+    "playa"
    ]
   },
   {
@@ -350,18 +392,25 @@
    "url": "https://www.webcamsdeasturias.com/asturias/centro/gijon/gijon/fomento-poniente/87/",
    "fuente": "Webcams de Asturias",
    "categorias": [
+    "playa",
     "puerto"
    ]
   },
   {
    "nombre": "San Lorenzo · La Escalerona",
    "url": "https://www.webcamsdeasturias.com/asturias/centro/gijon/gijon/la-escalerona-playa-de-san-lorenzo-hd/148/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "San Lorenzo · La Cantábrica",
    "url": "https://www.webcamsdeasturias.com/asturias/gijon/gijon/san-lorenzo/panoramica-playa-hd/198/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "San Lorenzo · El Tostaderu",
@@ -384,8 +433,8 @@
    "url": "https://www.webcamsdeasturias.com/asturias/centro/gijon/costa/el-rinconin-san-lorenzo-hd/126/",
    "fuente": "Webcams de Asturias",
    "categorias": [
-    "poblacion",
-    "rio"
+    "playa",
+    "poblacion"
    ]
   }
  ],
@@ -393,7 +442,10 @@
   {
    "nombre": "Luanco · Playa de La Ribera",
    "url": "https://www.webcamsdeasturias.com/asturias/cabo-penas/gozon/luanco/playa-de-la-ribera-hd/24/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Muelle de Luanco",
@@ -543,13 +595,17 @@
   {
    "nombre": "Playa de Toró · Mirador",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/llanes/llanes/playa-de-toro-mirador-de-toro-hd/53/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Playa del Sablón II · Los cubos de La Memoria",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/llanes/el-sablon/los-cubos-de-la-memoria-hd/201/",
    "fuente": "Webcams de Asturias",
    "categorias": [
+    "playa",
     "puerto"
    ]
   },
@@ -576,12 +632,18 @@
   {
    "nombre": "Playa de Aguilar",
    "url": "https://www.webcamsdeasturias.com/asturias/bajo-nalon/muros-de-nalon/aguilar/playas-de-campofrio-aguilar-hd/122/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Playa de Aguilar II",
    "url": "https://www.webcamsdeasturias.com/asturias/bajo-nalon/muros-de-nalon/aguilar/playa-de-aguilar-ii-hd/205/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Barra de San Esteban de Pravia",
@@ -632,7 +694,10 @@
   {
    "nombre": "Playa de Navia",
    "url": "https://www.webcamsdeasturias.com/asturias/parque-historico-del-navia/navia/navia/playa-de-navia-hd/67/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Dársena de Navia",
@@ -645,7 +710,10 @@
   {
    "nombre": "Playa de Frejulfe",
    "url": "https://www.webcamsdeasturias.com/asturias/parque-historico-del-navia/navia/navia/playa-de-frejulfe-hd/98/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   }
  ],
  "Onís": [
@@ -772,29 +840,45 @@
   {
    "nombre": "Playa de La Franca",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente-de-asturias/ribadedeva/ribadedeva/playa-de-la-franca-hd/117/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   }
  ],
  "Ribadesella": [
   {
    "nombre": "Playa de Vega",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/ribadesella/vega/playa-de-vega-hd/132/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Playa de Santa Marina II",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/ribadesella/ribadesella/playa-de-santa-marina-hd/166/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Playa de Santa Marina I",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/ribadesella/ribadesella/la-guia-playa-de-santa-marina-hd/25/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Barra de Ribadesella",
    "url": "https://www.webcamsdeasturias.com/asturias/oriente/ribadesella/ribadesella/barra-de-ribadesella-hd/125/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "puerto",
+    "rio"
+   ]
   },
   {
    "nombre": "Paseo Princesa Letizia",
@@ -902,6 +986,7 @@
    "url": "https://www.webcamsdeasturias.com/asturias/bajo-nalon/soto-del-barco/san-juan-del-arena/playa-de-los-quebrantos-hd/149/",
    "fuente": "Webcams de Asturias",
    "categorias": [
+    "playa",
     "rio"
    ]
   },
@@ -942,13 +1027,17 @@
   {
    "nombre": "Playa de Anguileiro o La Grande",
    "url": "https://www.webcamsdeasturias.com/asturias/occidente/tapia-de-casariego/tapia-de-casariego/playa-de-tapia-anguileiro-o-la-grande-hd/114/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Playa de El Murallón",
    "url": "https://www.webcamsdeasturias.com/asturias/occidente/tapia-de-casariego/tapia/playa-la-grande-hd/140/",
    "fuente": "Webcams de Asturias",
    "categorias": [
+    "playa",
     "poblacion"
    ]
   },
@@ -957,6 +1046,7 @@
    "url": "https://www.webcamsdeasturias.com/asturias/occidente/tapia-de-casariego/tapia/playa-de-serantes-hd/141/",
    "fuente": "Webcams de Asturias",
    "categorias": [
+    "playa",
     "poblacion"
    ]
   }
@@ -1013,19 +1103,29 @@
   {
    "nombre": "Playa de Cadavedo",
    "url": "https://www.hispacams.com/webcams/playa-de-cadavedo/",
-   "fuente": "Hispacams"
+   "fuente": "Hispacams",
+   "categorias": [
+    "playa"
+   ]
   }
  ],
  "Villaviciosa": [
   {
    "nombre": "Playa de Rodiles I",
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-de-la-sidra/villaviciosa/rodiles/surf-barra-de-playa-de-rodiles-hd/44/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa"
+   ]
   },
   {
    "nombre": "Rodiles III · Barra",
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-de-la-sidra/villaviciosa/rodiles/playa-de-rodiles-hd/120/",
-   "fuente": "Webcams de Asturias"
+   "fuente": "Webcams de Asturias",
+   "categorias": [
+    "playa",
+    "rio"
+   ]
   },
   {
    "nombre": "Puerto de Tazones",
@@ -1040,7 +1140,7 @@
    "url": "https://www.webcamsdeasturias.com/asturias/comarca-de-la-sidra/villaviciosa/quintes/playa-espana-hd/164/",
    "fuente": "Webcams de Asturias",
    "categorias": [
-    "puerto"
+    "playa"
    ]
   },
   {

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pueblos de Asturias</title>
-<meta name="description" content="Previsión del tiempo y webcams en directo de los 78 concejos de Asturias.">
+<title>Pueblos d’Asturies</title>
+<meta name="description" content="Previsión del tiempu y webcams en direutu de los 78 conceyos d’Asturies.">
 <meta name="theme-color" content="#0B1620">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Pueblos">
@@ -13,42 +13,70 @@
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=14">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Barlow:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Barlow:wght@400;500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="app.css?v=15">
 </head>
 <body>
-<header class="cabecera">
-  <h1>Pueblos <em>d'Asturies</em></h1>
-  <p id="estado-datos" class="sub">Cargando previsión…</p>
-</header>
+<main class="contenedor">
+  <header class="cabecera">
+    <div>
+      <h1>Pueblos <em>d’Asturies</em></h1>
+      <p id="estado-datos" class="sub">Cargando previsión…</p>
+    </div>
+    <div class="idioma" role="group" aria-label="Idioma">
+      <button type="button" data-lang="ast" aria-pressed="true">AST</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
 
-<section class="lienzo">
-  <div class="modos" role="tablist" aria-label="Colorear el mapa por">
-    <button role="tab" data-modo="temp" aria-selected="true">Temperatura</button>
-    <button role="tab" data-modo="max" aria-selected="false">Máx. hoy</button>
-    <button role="tab" data-modo="cielo" aria-selected="false">Cielo</button>
-  </div>
-  <div id="mapa" class="mapa" aria-label="Mapa de concejos de Asturias">
-    <svg id="svg" role="img" preserveAspectRatio="xMidYMid meet"></svg>
-    <button id="reencuadrar" class="reencuadrar" hidden aria-label="Ver toda Asturias">⤢</button>
-  </div>
-  <div id="leyenda" class="leyenda"></div>
-</section>
+  <div id="favoritos" class="favoritos" hidden></div>
 
-<section class="listado">
-  <div class="caja-buscar">
-    <input id="buscar" type="search" placeholder="Busca un concejo…" autocomplete="off" aria-label="Buscar concejo">
-    <button id="borrar" class="borrar" type="button" aria-label="Borrar búsqueda" hidden>×</button>
-  </div>
-  <div id="panel" class="panel" aria-live="polite"></div>
-  <ul id="lista" hidden></ul>
-  <button id="ver-todos" class="ver-todos" type="button">Ver los 78 concejos</button>
-  <p class="creditos">Tiempo: AEMET OpenData · Límites: IGN (CC-BY 4.0) · Webcams: se abren en su web de origen.</p>
-</section>
+  <section class="lienzo">
+    <div class="modos" role="tablist" aria-label="Colorear el mapa por">
+      <button type="button" role="tab" data-modo="temp" aria-selected="true">Temperatura</button>
+      <button type="button" role="tab" data-modo="max" aria-selected="false">Máx. güei</button>
+      <button type="button" role="tab" data-modo="cielo" aria-selected="false">Cielu</button>
+      <button type="button" role="tab" data-modo="lluvia" aria-selected="false">Lluvia</button>
+    </div>
+    <div id="mapa" class="mapa" aria-label="Mapa de conceyos d’Asturies">
+      <svg id="svg" role="img" preserveAspectRatio="xMidYMid meet"></svg>
+      <button id="reencuadrar" class="reencuadrar" type="button" hidden aria-label="Ver toa Asturies">⤢</button>
+    </div>
+    <div id="leyenda" class="leyenda"></div>
+    <div id="filtros" class="filtros" role="group" aria-label="Filtros de conceyos">
+      <button type="button" data-filtro="todos" aria-pressed="true">Toos</button>
+      <button type="button" data-filtro="webcam" aria-pressed="false">Con webcam</button>
+      <button type="button" data-filtro="costa" aria-pressed="false">Costa</button>
+      <button type="button" data-filtro="interior" aria-pressed="false">Interior</button>
+      <button type="button" data-filtro="montana" aria-pressed="false">Montaña</button>
+    </div>
+    <div id="cats-webcam" class="filtros subfiltros" role="group" aria-label="Categoríes de webcam" hidden>
+      <button type="button" data-cat="todas" aria-pressed="true">Toes</button>
+      <button type="button" data-cat="playa" aria-pressed="false">Sableres</button>
+      <button type="button" data-cat="puerto" aria-pressed="false">Puertos</button>
+      <button type="button" data-cat="montana" aria-pressed="false">Montaña</button>
+      <button type="button" data-cat="poblacion" aria-pressed="false">Poblaciones</button>
+      <button type="button" data-cat="rio" aria-pressed="false">Ríos</button>
+    </div>
+  </section>
+
+  <section class="listado">
+    <div class="caja-buscar">
+      <input id="buscar" type="search" placeholder="Gueta un conceyu…" autocomplete="off" aria-label="Guetar conceyu">
+      <button id="borrar" class="borrar" type="button" aria-label="Esborrar gueta" hidden>×</button>
+    </div>
+    <div id="panel" class="panel" aria-live="polite"></div>
+    <ul id="lista" hidden></ul>
+    <button id="ver-todos" class="ver-todos" type="button">Ver los 78 conceyos</button>
+    <p class="creditos">Tiempu: AEMET OpenData · Llendes: IGN (CC-BY 4.0) · Webcams: ábrense na so web d’orixe.</p>
+  </section>
+</main>
 
 <div id="velo" class="velo" hidden></div>
-<section id="ficha" class="ficha" hidden aria-live="polite"></section>
+<section id="ficha" class="ficha" hidden role="dialog" aria-modal="true" aria-labelledby="ficha-titulo" aria-live="polite"></section>
 
-<script src="app.js?v=14"></script>
+<script type="module" src="js/main.js?v=15"></script>
 </body>
 </html>
