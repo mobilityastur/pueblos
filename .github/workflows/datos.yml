@@ -23,28 +23,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Recuperar datos anteriores (por si una fuente falla)
         run: |
           mkdir -p previo
           if git fetch --depth=1 origin datos; then
             git show origin/datos:cache.json > previo/cache.json || true
+            git show origin/datos:estado.json > previo/estado.json || true
           fi
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
       - name: Descargar previsión de AEMET por concejo
         env:
           AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}
-        run: python scripts/actualizar.py --salida out --previo previo
+        run: python3 scripts/actualizar.py --salida out --previo previo --solo-si-cambia
 
       - name: Publicar en la rama datos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [ -f out/.sin_cambios ]; then
+            echo "Sin cambios nuevos respecto a origin/datos; se omite el push."
+            exit 0
+          fi
+          rm -f out/.sin_cambios
           cd out
           git init -q -b datos
           git config user.name "github-actions[bot]"

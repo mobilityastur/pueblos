@@ -1,0 +1,22 @@
+name: Validación e tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Validar integridad de datos y versiones
+        run: python3 scripts/validar_datos.py
+
+      - name: Ejecutar tests unitarios
+        run: python3 -m unittest discover -s tests -v

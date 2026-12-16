@@ -1,0 +1,19 @@
+name: Comprobar webcams
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  webcams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Comprobar enlaces públicos de webcams
+        run: python3 scripts/validar_webcams.py

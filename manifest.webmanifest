@@ -1,6 +1,7 @@
 {
-  "name": "Pueblos de Asturias",
+  "name": "Pueblos d’Asturies",
   "short_name": "Pueblos",
+  "description": "Previsión del tiempu y webcams en direutu de los 78 conceyos d’Asturies.",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#0B1620",
