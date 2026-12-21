@@ -20,7 +20,9 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--noche); color: var(--texto); }
-body { font: 16px/1.4 Barlow, system-ui, -apple-system, sans-serif; padding-bottom: env(safe-area-inset-bottom); }
+/* Evita que iOS Safari "infle" el testu de bloques anchos */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font: 16px/1.4 Barlow, system-ui, -apple-system, sans-serif; padding-bottom: env(safe-area-inset-bottom); overflow-x: clip; }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--ambar); outline-offset: 2px; }
 
@@ -434,13 +436,16 @@ button { font: inherit; color: inherit; }
 .ficha .detalle .lluvia-det.alta strong, .ficha .detalle .lluvia-det.media strong { color: #7FD3F5; }
 
 /* ---------- Panel de tarxetes ---------- */
-.panel { display: grid; gap: 12px; margin-top: 12px; }
+.panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 12px; }
+.panel > * { min-width: 0; }
 @media (min-width: 860px) {
   .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
   .panel .slot-ancho { grid-column: 1 / -1; }
   .panel > div > .tarjeta { height: 100%; }
 }
-.tarjeta { background: var(--pizarra); border-radius: 18px; padding: 14px 14px 12px; }
+/* Los testos d'AEMET pueden traer URLs llargues ensin espacios */
+.tarjeta { background: var(--pizarra); border-radius: 18px; padding: 14px 14px 12px; min-width: 0; overflow-wrap: anywhere; }
+.mt > span, .zl > *, .d5 > * { min-width: 0; }
 .tarjeta h3 { margin: 0 0 2px; font: 600 13px/1.2 Barlow, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--suave); }
 .tarjeta .resumen { margin: 0 0 10px; font-size: 15px; color: var(--texto); }
 .tarjeta .pie-t { margin: 8px 0 0; font-size: 12px; color: var(--suave); }

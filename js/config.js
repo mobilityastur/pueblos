@@ -1,4 +1,4 @@
-export const VERSION_APP = "15";
+export const VERSION_APP = "16";
 export const TZ = "Europe/Madrid";
 export const REFRESCO_MS = 15 * 60 * 1000;
 export const LOCAL = location.hostname === "localhost" || location.hostname === "127.0.0.1";
